@@ -1,0 +1,42 @@
+<div align="center">
+
+# 🎙️ Gündem Masası · Haftalık Gündem
+
+**Yazılım ve yapay zekâ dünyasında bu hafta neler oldu? Her hafta öne çıkan haberler, kısa açıklamaları ve kaynaklarıyla burada.**
+
+[![Instagram code.ozge](https://img.shields.io/badge/code.ozge-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/code.ozge)
+[![Instagram webde_dp](https://img.shields.io/badge/webde__dp-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/webde_dp)
+
+*Her Pazar yeni bir bölüm eklenir. Güncellemeleri kaçırmamak için sağ üstten **Star (⭐)** vermeyi unutmayın!*
+
+</div>
+
+---
+
+## 📌 Nasıl çalışır?
+
+1. Her Pazar Instagram'da **Gündem Masası** Reels'inde haftanın iki öne çıkan haberini anlatıyor ve bir konuyu tartışıyoruz.
+2. Videoya sığmayan diğer haberler, detaylar ve tüm kaynak linkleri bu repoda.
+3. Her haftanın kendi sayfası var; aşağıdaki listeden ulaşabilirsiniz.
+
+---
+
+## 🏷️ Etiketler
+
+🤖 Yapay Zekâ · 💻 Yazılım · 🛠️ Araç / Açık Kaynak · 🔒 Güvenlik · 🏢 Sektör
+
+> Haberler yayın haftasında resmi ve güvenilir kaynaklardan doğrulanarak hazırlanır. Kanıt ile değerlendirme ayrı yazılır; "Haftanın tartışması" bölümleri yorumdur, haber değildir. Detaylar zamanla değişebilir, her haberin kaynağına göz atmanızı öneririz. Buradaki hiçbir içerik yatırım tavsiyesi değildir.
+
+---
+
+## 📑 Bölümler
+
+| Bölüm | Hafta | Öne çıkanlar |
+|---|---|---|
+| #01 | 29 Kasım 2026 · *Yakında* | — |
+
+---
+
+## 💬 Bize ulaşın
+
+Haber önerisi veya düzeltme için Instagram'dan **@code.ozge** ya da **@webde_dp** hesabına yazabilirsiniz.
