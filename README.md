@@ -33,7 +33,7 @@
 
 | Bölüm | Hafta | Öne çıkanlar |
 |---|---|---|
-| #01 | 29 Kasım 2026 · *Yakında* | — |
+| [#01](haftalar/hafta-01.md) | 29 Kasım 2026 | 🔒 Yapay zekâ destekli siber saldırılar · 💬 Okumadan canlıya alır mısın? |
 
 ---
 
