@@ -43,17 +43,6 @@ Bu liste bir haber kaynağından gelmiyor, bizim önerimiz. Kod yapay zekâdan d
 
 ---
 
-## 🧪 Denemeye değer
-
-Bu hafta GitHub'da öne çıkan repolar. Yıldız sayıları 27 Kasım 2026 itibarıyla yaklaşık değerlerdir.
-
-- **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** (Apache-2.0, ~57 bin ⭐): Git farklarını okuyup satır satır inceleme yorumu yazan, LLM ajanlı kod inceleme aracı.
-- **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** (Apache-2.0, ~60 bin ⭐): Kod yazan yapay zekâ ajanlarına canlı bir Chrome tarayıcısını inceleme ve kontrol etme imkânı verir (MCP sunucusu ve CLI).
-- **[GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)** (Apache-2.0, ~11 bin ⭐): Kod ajanlarına güncel web platformu en iyi uygulamalarını ve tarayıcı uyumluluğu rehberini veren beceri seti.
-- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** (MIT, ~76 bin ⭐): Bir konuyu Reddit, X, YouTube, Hacker News ve web'de araştırıp son 30 günün özetini çıkaran ajan becerisi.
-
----
-
 > 💬 Sizce bu haftanın en önemli gelişmesi hangisiydi? Instagram'daki videonun altına yazın!
 >
 > Bu sayfadaki hiçbir içerik yatırım veya güvenlik danışmanlığı değildir. Detaylar zamanla değişebilir, her haberin kaynağına göz atmanızı öneririz.
