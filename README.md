@@ -35,6 +35,7 @@
 |---|---|---|
 | [#01](haftalar/hafta-01.md) | 29 Kasım 2026 | 🔒 Yapay zekâ destekli siber saldırılar · 💬 Okumadan canlıya alır mısın? |
 | [#02](haftalar/hafta-02.md) | 6 Aralık 2026 | 🔒 Claude şifreleri kırdı mı? Kırmadı · 🛠️ AWS Project C2 |
+| [#03](haftalar/hafta-03.md) | 13 Aralık 2026 | 🔒 NemesIIS: yaması çıktı, ertesi gün saldırı · 🤖 TÜBİTAK BİLGE indirmeye açıldı |
 
 ---
 
